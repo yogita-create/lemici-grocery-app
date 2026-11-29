@@ -1,12 +1,21 @@
-import { useEffect } from 'react';
-import { Text, View } from 'react-native';
-import { getProducts, searchProducts } from './src/api/products';
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import ProductListScreen from './src/screens/ProductListScreen';
+import ProductDetailScreen from './src/screens/ProductDetailScreen';
+import { RootStackParamList } from './src/types/navigation';
+
+const Stack = createNativeStackNavigator<RootStackParamList>();
 
 export default function App() {
-  useEffect(() => {
-    getProducts(1).then((r) => console.log('page1', r.products.length)).catch((e) => console.log('ERR', e.message));
-    searchProducts('mil').then((r) => console.log('search', r.length)).catch((e) => console.log('ERR', e.message));
-  }, []);
-
-  return <View style={{ flex: 1, justifyContent: 'center' }}><Text>Check terminal</Text></View>;
+  return (
+    <SafeAreaProvider>
+      <NavigationContainer>
+        <Stack.Navigator>
+          <Stack.Screen name="ProductList" component={ProductListScreen} options={{ title: 'Groceries' }} />
+          <Stack.Screen name="ProductDetail" component={ProductDetailScreen} options={{ title: 'Details' }} />
+        </Stack.Navigator>
+      </NavigationContainer>
+    </SafeAreaProvider>
+  );
 }
