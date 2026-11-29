@@ -1,20 +1,12 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { useEffect } from 'react';
+import { Text, View } from 'react-native';
+import { getProducts, searchProducts } from './src/api/products';
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
-}
+  useEffect(() => {
+    getProducts(1).then((r) => console.log('page1', r.products.length)).catch((e) => console.log('ERR', e.message));
+    searchProducts('mil').then((r) => console.log('search', r.length)).catch((e) => console.log('ERR', e.message));
+  }, []);
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+  return <View style={{ flex: 1, justifyContent: 'center' }}><Text>Check terminal</Text></View>;
+}
