@@ -11,7 +11,6 @@ Built as part of the Lemici React Native Intern Assignment.
 | **APK / Expo link** | `ADD LINK HERE` |
 | **Walkthrough video** | `ADD LINK HERE` |
  
----
  
 ## Features
  
