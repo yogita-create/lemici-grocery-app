@@ -206,7 +206,7 @@ export default function ProductListScreen({ navigation }: Props) {
                                 <Text style={s.retry}>Retry</Text>
                             </TouchableOpacity>
                         </View>
-                    ) : null
+                    ) : undefined
                 }
                 initialNumToRender={10}
                 windowSize={7}
