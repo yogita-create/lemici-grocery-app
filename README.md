@@ -8,8 +8,15 @@ Built as part of the Lemici React Native Intern Assignment.
  
 | | |
 |---|---|
-| **APK / Expo link** | `ADD LINK HERE` |
+| **APK / Expo link** | https://expo.dev/accounts/yogu07/projects/app/builds/dbf9a528-d41a-43ef-878c-d4ff877231ce |
 | **Walkthrough video** | `ADD LINK HERE` |
+
+
+### Install the APK
+
+1. Open the APK link above on an Android phone.
+2. Under **Assets**, tap the `.apk` file to download it.
+3. Open the file. If Android asks, allow "Install unknown apps" for your browser.
  
  
 ## Features
