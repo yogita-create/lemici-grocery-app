@@ -71,3 +71,12 @@ export async function getProducts(
         hasMore: end < ALL_PRODUCTS.length,
     };
 }
+
+/** Returns products whose name or category matches the search query (case-insensitive). */
+export async function searchProducts(query: string): Promise<Product[]> {
+    const q = query.trim().toLowerCase();
+    if (!q) return [];
+    return ALL_PRODUCTS.filter(
+        (p) => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q)
+    );
+}
