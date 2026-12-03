@@ -8,7 +8,7 @@ Built as part of the Lemici React Native Intern Assignment.
  
 
 | **APK / Expo link** | https://expo.dev/accounts/yogu07/projects/app/builds/dbf9a528-d41a-43ef-878c-d4ff877231ce |  
-| **Walkthrough video** | https://drive.google.com/drive/folders/1MucsSWyLbwg8nQTNVpn6cMPUiLsfawnk?usp=sharing |
+| **Walkthrough video** | https://drive.google.com/drive/folders/1MucsSWyLbwg8nQTNVpn6cMPUiLsfawnk?usp=sharing  |
 
 
 ### Install the APK
@@ -27,7 +27,6 @@ Built as part of the Lemici React Native Intern Assignment.
 - **All states handled:** loading, empty, error with Retry, and messy data
 - **Offline mode:** shows the last loaded products with a clear message
 - **No crashes and no `NaN`:** prices and images are checked before they are shown
----
  
 ## Tech Stack
  
@@ -61,7 +60,6 @@ Then scan the QR code with **Expo Go**. Your phone and laptop must be on the sam
 npm install -g eas-cli
 eas login
 eas build -p android --profile preview
-```
  
 ---
  
