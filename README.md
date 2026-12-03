@@ -7,7 +7,7 @@ The app runs against a **fake API** that behaves like a real, messy one: random 
 Built as part of the Lemici React Native Intern Assignment.
  
 
-| **APK / Expo link** | https://expo.dev/accounts/yogu07/projects/app/builds/dbf9a528-d41a-43ef-878c-d4ff877231ce 
+| **APK / Expo link** | https://expo.dev/accounts/yogu07/projects/app/builds/dbf9a528-d41a-43ef-878c-d4ff877231ce     
 | **Walkthrough video** | https://drive.google.com/drive/folders/1MucsSWyLbwg8nQTNVpn6cMPUiLsfawnk?usp=sharing
 
 
